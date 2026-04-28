@@ -1,0 +1,8 @@
+{
+    "model_name": "94_LSTM_4_128_0.001_20_32",
+    "n_generated": 10000,
+    "n_matches": 200,
+    "eval_size": 113354,
+    "accuracy": 2.0,
+    "recall": 0.17643841417153341
+}

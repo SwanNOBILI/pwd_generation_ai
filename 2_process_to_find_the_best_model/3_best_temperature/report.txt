@@ -1,0 +1,33 @@
+In this step, we search a better model based on the previous conclusions that we made.
+
+Here are the models:
+--------------------------------------------------------------------------------------------
+	LSTM n°1
+--n_layers 6 --hidden_size 128 --lr 0.0015 --max_epochs 25 --batch_size 48
+--------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------------
+	LSTM n°2
+--n_layers 4 --hidden_size 128 --lr 0.0015 --max_epochs 22 --batch_size 48
+--------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------------
+	LSTM n°3
+--n_layers 4 --hidden_size 128 --lr 0.001 --max_epochs 30 --batch_size 48
+--------------------------------------------------------------------------------------------
+
+We compare those models, with the previous better one that was:
+-voc_size 94 -a LSTM --n_layers 4 --hidden_size 128 --lr 0.001 --max_epochs 30 --batch_size 48
+And also with the very first one (that had a better "recall" than any other one):
+-voc_size 94 -a LSTM --n_layers 4 --hidden_size 128 --lr 0.001 --max_epochs 20 --batch_size 48
+
+We try 4 different temperatures for each model and then select a final model (with an adequate temperature)
+--temp 0.8; --temp 1.0; --temp 1.2; --temp 1.5
+
+The best model found is the one from this file:
+--------------------------------------------------------------------------------------------
+	BEST LSTM
+--n_layers 4 --hidden_size 128 --lr 0.001 --max_epochs 20 --batch_size 32 --temp 1.2
+--------------------------------------------------------------------------------------------
+
+We could improve the final model by reducing the --voc_size,
+or by making a new train strategy (with EARLY Stopping), or coverage/accuracy compute during training.
+But we didn't have the time to do so.

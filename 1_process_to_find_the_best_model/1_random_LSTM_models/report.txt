@@ -1,0 +1,6 @@
+We launched random LSTM models (random hyperparameters) and selected the one with the lowest "best_loss" value.
+
+The best choice is the model with:
+-voc_size 94 -a LSTM --n_layers 4 --hidden_size 128 --lr 0.001 --max_epochs 20 --batch_size 32
+
+We use this model to do the next step that is "2_architecture_choice".

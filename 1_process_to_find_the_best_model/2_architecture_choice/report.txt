@@ -1,0 +1,9 @@
+Here the goal is to test the several architectures and see which one is the best (with the best previous hyperparameters found).
+
+Among the architectures tested, "LSTM" achieved the best performance. 
+However, it also required the longest training time.
+
+To balance `training efficiency` and `model performance`, we chose to use the "GRU" architecture instead. 
+While its final performance is slightly below that of LSTM, it converges significantly faster and requires less training time overall. 
+
+As such, we will carry out the next step "3_hyperparameters_search" using "GRU", with a relatively low --max_epochs value to reflect its faster convergence rate.

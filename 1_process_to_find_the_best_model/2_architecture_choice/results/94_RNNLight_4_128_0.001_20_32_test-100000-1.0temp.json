@@ -1,0 +1,8 @@
+{
+    "model_name": "94_RNNLight_4_128_0.001_20_32",
+    "n_generated": 100000,
+    "n_matches": 1580,
+    "eval_size": 113354,
+    "accuracy": 1.58,
+    "recall": 1.3938634719551142
+}

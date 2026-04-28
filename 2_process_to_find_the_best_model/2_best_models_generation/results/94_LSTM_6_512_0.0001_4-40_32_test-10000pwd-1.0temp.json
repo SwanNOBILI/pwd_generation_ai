@@ -1,0 +1,8 @@
+{
+    "model_name": "94_LSTM_6_512_0.0001_4-40_32",
+    "n_generated": 10000,
+    "n_matches": 112,
+    "test_size": 56678,
+    "accuracy": 1.12,
+    "recall": 0.1976075373160662
+}

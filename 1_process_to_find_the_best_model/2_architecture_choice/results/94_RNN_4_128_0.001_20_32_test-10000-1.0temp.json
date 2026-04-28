@@ -1,0 +1,8 @@
+{
+    "model_name": "94_RNN_4_128_0.001_20_32",
+    "n_generated": 10000,
+    "n_matches": 292,
+    "eval_size": 113354,
+    "accuracy": 2.92,
+    "recall": 0.2576000846904388
+}

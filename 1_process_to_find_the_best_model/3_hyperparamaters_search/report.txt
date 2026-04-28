@@ -1,0 +1,26 @@
+Now we want to find the best hyperparameters, using the same architecture "GRU".
+
+Here are the tested hyperparamaters:
+--n_layers [1, 2, 4]
+--hidden_size [64, 128, 256]
+--lr [0.01, 0.003, 0.001, 0.0003]
+--max_epochs 15
+--batch_size 48
+
+We tested the 36 (3*3*4*1*1) possible combinations of those hyperparameters.
+
+We only took into consideration the 3 best models and save their hyperparameters, that are:
+--------------------------------------------------------------------------------------------
+	GRU n°1
+--n_layers 2 --hidden_size 128 --lr 0.0005 --max_epochs 15 --batch_size 48
+--------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------------
+	GRU n°2
+--n_layers 4 --hidden_size 128 --lr 0.0005 --max_epochs 15 --batch_size 48
+--------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------------
+	GRU n°3
+--n_layers 4 --hidden_size 128 --lr 0.0015 --max_epochs 15 --batch_size 48
+--------------------------------------------------------------------------------------------
+
+We use those 3 models in the next step "4_best_model_generation" by using the same hyperparameters, but with the "LSTM" architecture.

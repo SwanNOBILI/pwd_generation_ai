@@ -1,0 +1,8 @@
+{
+    "model_name": "94_GRU_1_128_0.001_15_48",
+    "n_generated": 100000,
+    "n_matches": 1586,
+    "eval_size": 113354,
+    "accuracy": 1.586,
+    "recall": 1.39915662438026
+}

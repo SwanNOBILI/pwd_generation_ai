@@ -1,0 +1,13 @@
+In this step, we use the hyperparameters from the last step to train "LSTM" models.
+We will compare the 3 "GRU" models and the 3 "LSTM" models with the evaluation process and save the best one.
+
+The best choice is the model with:
+-voc_size 94 -a LSTM --n_layers 4 --hidden_size 128 --lr 0.0015 --max_epochs 30 --batch_size 48
+
+Nevertheless, we see that our first considered model is slightly better than this one, as its "accuracy" & "recall" are greater.
+But the "best_loss" isn't better, so that means that our current model overfitted.
+
+As a consequence, we will try 3 new models based on previous conclusions:
+- when "n_layers" increases, we have better results
+- the models are overfitting, let's reduce --max_epochs
+- our first model has better results, let's try the same hyperparameters but with higher --max_epochs
